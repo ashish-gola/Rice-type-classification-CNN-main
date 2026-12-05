@@ -1,7 +1,8 @@
 Flask==3.0.0
-tensorflow==2.14.0
-tensorflow-hub==0.15.0
-numpy==1.24.0
+tensorflow==2.16.2
+tensorflow-hub==0.16.1
+tf-keras==2.16.0
+numpy==1.26.4
 opencv-python==4.8.0.74
 h5py==3.10.0
 setuptools<81

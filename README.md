@@ -63,7 +63,7 @@ This clear label makes it easy to see the model's classification after each imag
 
 ### Requirements
 
-- Python **3.11**
+- Python **3.12**
 - pip
 - A terminal (PowerShell on Windows, or a terminal on macOS/Linux)
 
@@ -72,7 +72,7 @@ The trained model and Python packages are included as project files and dependen
 ### Windows PowerShell
 
 ```powershell
-py -3.11 -m venv .venv
+py -3.12 -m venv .venv
 .\.venv\Scripts\Activate.ps1
 python -m pip install --upgrade pip
 python -m pip install -r requirements.txt
@@ -88,7 +88,7 @@ python -m pip install -r requirements.txt
 ### macOS or Linux
 
 ```bash
-python3.11 -m venv .venv
+python3.12 -m venv .venv
 source .venv/bin/activate
 python -m pip install --upgrade pip
 python -m pip install -r requirements.txt
@@ -176,9 +176,10 @@ The pre-trained model is saved as `rice.h5` in the project root and loaded when 
 `requirements.txt` contains the Python packages used by the application:
 
 - Flask 3.0
-- TensorFlow 2.14
-- TensorFlow Hub 0.15
-- NumPy 1.24
+- TensorFlow 2.16.2
+- TensorFlow Hub 0.16.1
+- tf-keras 2.16.0
+- NumPy 1.26.4
 - OpenCV 4.8
 - h5py 3.10
 - Setuptools below 81

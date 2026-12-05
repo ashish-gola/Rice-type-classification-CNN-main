@@ -1,6 +1,8 @@
 import os
 import warnings
 
+os.environ["TF_USE_LEGACY_KERAS"] = "1"
+
 import cv2
 import numpy as np
 import tensorflow_hub as hub
